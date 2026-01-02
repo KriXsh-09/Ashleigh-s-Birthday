@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surprise for You</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Patrick+Hand&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container" id="main-container">
+        <div class="sticker-wrapper floating" id="sticker-container">
+            <img src="https://i.postimg.cc/ZnB81QVd/cat-cookie.png" alt="Cute Cookie Sticker" id="cat-sticker">
+        </div>
+        <div class="content" id="content-area">
+            <h1 class="question">hey! i made something for you<br>Will you see it? Well Not that You have any other
+                choice.</h1>
+            <div class="buttons">
+                <button id="yes-btn">yes</button>
+                <button id="no-btn">no</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 1.5: Hehe! (Intermediate) -->
+    <div id="hehe-section" class="container" style="display: none;">
+        <div class="sticker-wrapper floating">
+            <img src="https://i.postimg.cc/qq3Km3vN/cookie-hehe.png" alt="Giggling Cookie Sticker" id="hehe-cat"
+                class="hehe-sticker">
+        </div>
+        <div class="content">
+            <h1 class="question">Hehe!</h1>
+            <p class="hehe-text">I knew you would choose yes</p>
+            <div class="buttons">
+                <button id="next-btn-hehe">NEXT</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 2: Camera (Smile!) -->
+    <div id="camera-section" class="container" style="display: none;">
+        <div class="camera-ui">
+            <div class="sticker-wrapper floating" id="camera-cat-wrapper">
+                <img src="https://i.postimg.cc/63TdKbtg/cookie-camera.jpg" alt="Cookie with Camera" id="camera-cat">
+                <div class="speech-bubble">Smile!</div>
+            </div>
+
+            <div class="camera-box">
+                <div class="camera-container">
+                    <video id="webcam" autoplay playsinline></video>
+                    <div class="camera-overlay"></div>
+                </div>
+                <button id="capture-btn">📸 CLICK!</button>
+            </div>
+        </div>
+        <canvas id="photo-canvas" style="display:none;"></canvas>
+    </div>
+
+    <!-- Section 3: Birthday Celebration -->
+    <div id="birthday-section" class="container" style="display: none;">
+        <div class="birds-container">
+            <!-- Birds will be added via JS or CSS -->
+        </div>
+        <div class="decorated-photo-frame">
+            <img id="captured-photo" src="" alt="Your Smile">
+        </div>
+        <!-- Digital Cake -->
+        <div class="digital-cake-wrapper">
+            <div class="digital-cake">
+                <div class="cake-visuals">
+                    <div class="candle">
+                        <div class="flame" id="flame"></div>
+                    </div>
+                    <img src="https://i.postimg.cc/rw8RcZJ2/Cake.png" alt="Birthday Cake" class="cake-image">
+                </div>
+                <p class="blow-instruction" id="blow-hint">🎤 Blow to make a wish!</p>
+            </div>
+        </div>
+        <h1 class="birthday-text">Happy Birthday Ash! ✨</h1>
+    </div>
+
+    <!-- Twisted Series Theme Book Popup -->
+    <div id="scroll-popup" class="book-overlay" style="display: none;">
+        <div class="book-container">
+            <div class="book">
+                <div class="spine-center"></div>
+                <!-- Left Page: Cover/Title Style -->
+                <div class="page left-page">
+                    <div class="page-border">
+                        <div class="book-decor top-decor">👑</div>
+                        <h1 class="book-title-main">Twisted<br>Birthday</h1>
+                        <p class="book-subtitle">Special Edition</p>
+                        <div class="divider">♦</div>
+                        <p class="book-quote">"She's the queen of her own world,<br>and today, the stars align for her."
+                        </p>
+                        <div class="book-decor bottom-decor">❄️</div>
+                    </div>
+                </div>
+
+                <!-- Right Page: The Message -->
+                <div class="page right-page">
+                    <div class="page-content">
+                        <h2 class="chapter-title">Chapter 18</h2>
+                        <span class="chapter-subtitle">The Beginning of Everything</span>
+
+                        <p class="book-text">
+                            <span class="drop-cap">O</span>nce upon a time, a radiant queen was born, and the universe
+                            whispered her name.
+                            Ashleigh, your 18th chapter begins with a burst of starlight.
+                        </p>
+                        <p class="book-text">
+                            This year will be written in shared glances, unplanned moments, and a love that grows by
+                            choosing each other,
+                            where every page glitters with the magic of your smile.
+                        </p>
+                        <p class="book-text">
+                            May your journey be as enchanting as your favorite stories, as wondrous as a perfect plot
+                            twist,
+                            and as joyful as discovering a hidden treasure of love.
+                        </p>
+                        <p class="sign-off"><span style="white-space: nowrap;">💖 Happy Birthday, Ashleigh!
+                                💖</span><br>Welcome to the most beautiful chapter of your life.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
